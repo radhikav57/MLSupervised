@@ -1,0 +1,39 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+
+# VS Code settings
+.vscode/
+
+# PyCharm / IDE
+.idea/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Dataset folders (very important)
+dataset/
+data/
+datasets/
+
+# Model files (large files)
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.ckpt
+*.model
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
